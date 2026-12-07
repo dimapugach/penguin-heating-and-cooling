@@ -495,7 +495,6 @@ function apply(l){
  $$('[data-t]').forEach(e=>{e.textContent=t(e.dataset.t)});
  $$('#gal img').forEach((im,i)=>{im.alt=t(gal[i].k)});
  $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
- try{localStorage.setItem('pg-lang',lang)}catch(e){}
  showFiles();renderStep();
 }
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));
@@ -556,8 +555,7 @@ $('#next').addEventListener('click',()=>{
 });
 form.addEventListener('submit',e=>e.preventDefault());
 
-let saved='en';try{saved=localStorage.getItem('pg-lang')||'en'}catch(e){}
-apply(saved);
+apply('en');
 }
 </script>
 <style>
