@@ -568,7 +568,7 @@ apply('en');
 </style>
 <button class="totop" id="toTop" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>
-{const b=document.getElementById('toTop');const f=()=>b.classList.toggle('on',scrollY>500);addEventListener('scroll',f,{passive:true});f();
+{const b=document.getElementById('toTop');const f=()=>b.classList.toggle('on',(scrollY||document.documentElement.scrollTop||document.body.scrollTop)>200);addEventListener('scroll',f,{passive:true});f();
 b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});});}
 </script>
 </body>
