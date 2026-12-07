@@ -6,6 +6,7 @@
 <title>Penguin Heating & Cooling</title>
 <meta name="claude:search" content="Homepage preview for a Winnipeg heating, cooling and HVAC company website. Visitors browse service cards and a photo gallery of real company work, and fill in a multi-step service booking form. Navy, ice-blue and orange design with a sticky header and a mobile call/book/quote bar. Also called an HVAC contractor website or furnace and air conditioning service site.">
 <meta name="description" content="Penguin Heating & Cooling Technologies Inc. — furnace, air conditioning, water heater, duct cleaning and commercial HVAC services in Winnipeg, Manitoba. Call (204) 777-2323.">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -68,9 +69,9 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .lang button[aria-pressed=true]{background:var(--ice);color:var(--navy)}
 header.main{position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .hbar{display:flex;align-items:center;gap:18px;min-height:70px}
-.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1;gap:3px}
-.logo b{font:800 27px/1 Montserrat,sans-serif;color:#4f9bff;letter-spacing:-.5px}
-.logo span{font:700 12.5px/1 Montserrat,sans-serif;color:var(--heat)}
+.logo{display:flex;align-items:center;background:#fff;border-radius:10px;padding:5px 12px;line-height:0;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.logo img{height:62px;width:auto}
+@media(max-width:600px){.logo img{height:46px}.logo{padding:4px 9px}}
 .hbar .sp{flex:1}
 .hphone{display:flex;gap:8px;align-items:center;text-decoration:none;font:700 17px Montserrat,sans-serif}
 .hphone svg{color:var(--ice)}
@@ -78,7 +79,7 @@ header.main{position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;b
 .burger svg.i{width:26px;height:26px}
 nav.menu{border-top:1px solid rgba(255,255,255,.08)}
 nav.menu ul{list-style:none;margin:0 auto;padding:0 max(4vw,16px);max-width:1240px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-nav.menu a{display:block;padding:12px 11px;text-decoration:none;font:600 12.5px Montserrat,Heebo,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#d7e6f5;white-space:nowrap;border-bottom:3px solid transparent}
+nav.menu a{display:block;padding:12px 8px;text-decoration:none;font:600 12.5px Montserrat,Heebo,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#d7e6f5;white-space:nowrap;border-bottom:3px solid transparent}
 nav.menu a:hover{color:#fff;border-color:var(--ice)}
 @media(max-width:1000px){.hphone .num{display:none}}
 @media(max-width:780px){
@@ -96,7 +97,7 @@ nav.menu a:hover{color:#fff;border-color:var(--ice)}
 </div></div>
 <header class="main">
  <div class="wrap hbar">
-  <a class="logo" href="#home" aria-label="Penguin Heating & Cooling — home"><b>Penguin</b><span>Heating &amp; Cooling</span></a>
+  <a class="logo" href="#home" aria-label="Penguin Heating & Cooling — home"><img src="img/logo.webp" alt="Penguin Heating & Cooling Technologies Inc." width="720" height="332"></a>
   <span class="sp"></span>
   <a class="hphone" href="tel:+12047772323"><svg class="i"><use href="#i-phone"/></svg><span class="num ltr">(204) 777-2323</span></a>
   <a class="btn b-heat" href="#book" data-t="book">Book a service</a>
@@ -411,7 +412,7 @@ label.f i{font-style:normal;color:#d94e1c}
 @media(max-width:820px){.ct .grid{grid-template-columns:1fr}}
 footer{background:#04142a;color:#9fb6cc;font-size:14px;padding:32px 0 calc(32px + env(safe-area-inset-bottom))}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
-footer .logo b{font-size:22px}
+footer .logo img{height:60px}
 .mbar{display:none}
 @media(max-width:780px){
  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;inset-inline:0;bottom:0;z-index:50;background:var(--navy);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
@@ -429,7 +430,7 @@ footer .logo b{font-size:22px}
  </div>
 </div></section>
 <footer><div class="wrap">
- <a class="logo" href="#home"><b>Penguin</b><span>Heating &amp; Cooling Technologies Inc.</span></a>
+ <a class="logo" href="#home" aria-label="Penguin Heating & Cooling — back to top"><img loading="lazy" src="img/logo.webp" alt="Penguin Heating & Cooling Technologies Inc." width="720" height="332"></a>
  <span>© <span id="yr"></span> Penguin Heating &amp; Cooling Technologies Inc. · <span class="ltr">(204) 777-2323</span></span>
 </div></footer>
 <nav class="mbar" aria-label="Quick actions">

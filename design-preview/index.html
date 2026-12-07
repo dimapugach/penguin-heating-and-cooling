@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Penguin — Design Preview</title>
 <meta name="claude:search" content="Design preview of a Winnipeg heating and cooling company homepage in a dark, minimal contractor style. Full-screen photo hero, numbered service cards, a six-step process, featured project photos, why-choose-us figures, reviews links and a four-column footer. Near-black and white palette with a small orange accent, like a premium renovation or home-services website.">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -43,9 +44,9 @@ a{color:inherit}
 header{position:fixed;top:0;inset-inline:0;z-index:50;color:#fff;transition:background .3s}
 header.scd{background:rgba(23,23,23,.96);backdrop-filter:blur(8px)}
 header .wrap{display:flex;align-items:center;gap:28px;min-height:84px}
-.logo{text-decoration:none;line-height:1}
-.logo b{display:block;font:700 22px "Inter Tight",sans-serif;letter-spacing:.14em}
-.logo span{font:500 10.5px Inter,sans-serif;letter-spacing:.28em;color:#bdbdbd}
+.logo{display:inline-flex;align-items:center;background:#fff;border-radius:4px;padding:6px 12px;line-height:0}
+.logo img{height:58px;width:auto}
+@media(max-width:600px){.logo img{height:40px}}
 nav{display:flex;gap:26px;margin-inline-start:auto}
 nav a{text-decoration:none;font-size:14.5px;color:#e5e5e5;padding:8px 0;border-bottom:1px solid transparent}
 nav a:hover{color:#fff;border-color:var(--or)}
@@ -57,7 +58,7 @@ header .btn{min-height:44px;padding:0 20px;font-size:14px}
 </style>
 <div class="pv">Design preview only — your live Penguin site is unchanged</div>
 <header id="hd"><div class="wrap">
- <a class="logo" href="#top"><b>PENGUIN</b><span>HEATING &amp; COOLING</span></a>
+ <a class="logo" href="#top" aria-label="Penguin Heating & Cooling — home"><img src="img/logo.webp" alt="Penguin Heating & Cooling Technologies Inc." width="720" height="332"></a>
  <nav id="nav"><a href="#top">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#about">About Us</a><a href="#process">Our Process</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
  <a class="btn line" href="#contact">Book a Service</a>
  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -248,7 +249,7 @@ footer{background:var(--blk2);color:#a3a3a3;font-size:14.5px;padding:72px 0 calc
 </style>
 <footer><div class="wrap">
  <div class="fg">
-  <div><a class="logo" href="#top" style="color:#fff"><b>PENGUIN</b><span>HEATING &amp; COOLING</span></a><p style="margin-top:18px;max-width:30ch">In the cold or heat, our quality can't be beat.</p></div>
+  <div><a class="logo" href="#top" aria-label="Penguin Heating & Cooling — back to top"><img loading="lazy" src="img/logo.webp" alt="Penguin Heating & Cooling Technologies Inc." width="720" height="332"></a><p style="margin-top:18px;max-width:30ch">In the cold or heat, our quality can't be beat.</p></div>
   <div><h3>COMPANY</h3><ul><li><a href="#about">About Us</a></li><li><a href="#process">Our Process</a></li><li><a href="#projects">Projects</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
   <div><h3>SERVICES</h3><ul><li><a href="#services">Heating</a></li><li><a href="#services">Cooling</a></li><li><a href="#services">Water Heaters</a></li><li><a href="#services">Commercial HVAC</a></li></ul></div>
   <div><h3>SERVICE AREAS</h3><ul><li>Winnipeg</li><li>Selkirk · Stonewall</li><li>Steinbach · Niverville</li><li>Portage la Prairie · Gimli</li><li>Morden · Winkler</li></ul></div>
