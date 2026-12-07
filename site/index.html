@@ -560,5 +560,18 @@ let saved='en';try{saved=localStorage.getItem('pg-lang')||'en'}catch(e){}
 apply(saved);
 }
 </script>
+<style>
+.totop{position:fixed;inset-inline-end:20px;bottom:24px;z-index:70;width:52px;height:52px;border-radius:50%;border:0;background:#FF6B35;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.28);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s,background .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:#00B4D8}
+.totop:focus-visible{outline:3px solid #00B4D8;outline-offset:3px}
+.totop svg{width:24px;height:24px}
+@media(max-width:780px){.totop{bottom:calc(72px + env(safe-area-inset-bottom));inset-inline-end:14px;width:48px;height:48px}}
+</style>
+<button class="totop" id="toTop" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+{const b=document.getElementById('toTop');const f=()=>b.classList.toggle('on',scrollY>500);addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});});}
+</script>
 </body>
 </html>
