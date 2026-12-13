@@ -571,5 +571,16 @@ apply('en');
 {const b=document.getElementById('toTop');const f=()=>b.classList.toggle('on',(scrollY||document.documentElement.scrollTop||document.body.scrollTop)>200);addEventListener('scroll',f,{passive:true});f();
 b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});});}
 </script>
+<style>
+.devband{position:fixed;left:50%;top:50%;z-index:80;width:200vmax;transform:translate(-50%,-50%) rotate(var(--dev-angle,-30deg));pointer-events:none;background:rgba(255,107,53,.78);box-shadow:0 0 0 3px rgba(255,255,255,.35),0 10px 40px rgba(0,0,0,.25);color:#fff;text-align:center;padding:14px 0;font:800 clamp(22px,3.4vw,44px)/1.1 Montserrat,system-ui,sans-serif;letter-spacing:.18em;white-space:nowrap;overflow:hidden;user-select:none;display:flex;justify-content:center}
+.devband span{flex:none}
+.devband span{margin:0 .9em}
+@media print{.devband{display:none}}
+</style>
+<div class="devband" id="devBand" aria-hidden="true"><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span></div>
+<p class="sr-dev" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">This website is under development.</p>
+<script>
+{const d=document.getElementById('devBand');const f=()=>d.style.setProperty('--dev-angle',(-Math.atan2(innerHeight,innerWidth)*180/Math.PI).toFixed(2)+'deg');addEventListener('resize',f);f();}
+</script>
 </body>
 </html>
