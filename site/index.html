@@ -577,8 +577,9 @@ b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: red
 .devband span{margin:0 .9em}
 @media print{.devband{display:none}}
 </style>
-<div class="devband" id="devBand" aria-hidden="true"><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span></div>
-<p class="sr-dev" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">This website is under development.</p>
+<!-- UNDER DEVELOPMENT band: switched off for now. To bring it back, delete style="display:none" below. -->
+<div class="devband" id="devBand" aria-hidden="true" style="display:none"><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span><span>•</span><span>UNDER DEVELOPMENT</span></div>
+<p class="sr-dev" hidden style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">This website is under development.</p>
 <script>
 {const d=document.getElementById('devBand');const f=()=>d.style.setProperty('--dev-angle',(-Math.atan2(innerHeight,innerWidth)*180/Math.PI).toFixed(2)+'deg');addEventListener('resize',f);f();}
 </script>
